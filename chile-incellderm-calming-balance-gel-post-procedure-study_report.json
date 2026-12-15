@@ -855,5 +855,9 @@
       ],
       "conclusion": "Le RIMAN Skincare INCELLDERM Calming Balance Gel démontre une efficacité exceptionnelle dans la stabilisation de la barrière et l'hydratation au sein des divers microclimats du Chili, particulièrement pour les soins post-procédure. Avec une moyenne composite de 3,73 et de fortes notes de texture (T2B 92,0 %), le produit valide son architecture de formulation avancée. Cependant, l'expansion du marché est entravée par des écarts de valeur perçue, des préoccupations de transparence réglementaire et des frictions d'utilisabilité significatives concernant le boulochage de texture. Pour élever le NPS de -4,5 vers un territoire positif, RIMAN doit mettre en œuvre des campagnes éducatives ciblées sur la sécurité des ingrédients, optimiser la matrice du gel pour une meilleure compatibilité de superposition et renforcer les incitations B2B telles que le soutien de co-marketing. Traiter ces leviers stratégiques sera crucial pour convertir la base substantielle d'utilisateurs passifs (79,5 %) en défenseurs actifs de la marque dans le secteur de la dermatologie latino-américaine."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
